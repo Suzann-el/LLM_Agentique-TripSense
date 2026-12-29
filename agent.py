@@ -23,7 +23,7 @@ import math
 import requests
 from anthropic import Anthropic
 
-MODEL = "claude-sonnet-4-5"
+MODEL = "claude-sonnet-5-6"
 
 client = Anthropic(api_key=os.environ.get("ANTHROPIC_API_KEY"))
 
